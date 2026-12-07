@@ -2,15 +2,22 @@
 
 My LeetCode problem-solving journey in Python.
 
-## Topics
+## Quick access
 
-- [Arrays](Arrays/README.md)
-- [Two Pointers](Two-Pointers/README.md)
-- [Strings](Strings/README.md)
-- [Sorting](Sorting/README.md)
-- [Binary Search](Binary-Search/README.md)
-- [Sliding Window](Sliding-Window/README.md)
-- [Hash Maps](Hash-Maps/README.md)
+**[Open all original LeetCode uploads](LeetCode/)** — LeetHub saves the submitted solution files here.
+
+## Browse by topic
+
+Topic-wise copies are grouped inside the `Topics/` folder:
+
+- [Arrays](Topics/Arrays/README.md)
+- [Two Pointers](Topics/Two-Pointers/README.md)
+- [Strings](Topics/Strings/README.md)
+- [Sorting](Topics/Sorting/README.md)
+- [Binary Search](Topics/Binary-Search/README.md)
+- [Sliding Window](Topics/Sliding-Window/README.md)
+- [Hash Maps](Topics/Hash-Maps/README.md)
+- [All topics](Topics/README.md)
 
 ## Automatic progress tracking
 
@@ -21,4 +28,4 @@ A GitHub Actions workflow checks the public LeetCode profile for `jS6usiDjJt` da
 - `scripts/update_progress.mjs` fetches public profile data without account credentials.
 - `.github/workflows/update-leetcode-progress.yml` schedules the update.
 
-LeetCode does not provide a documented public API, so this tracker depends on an unofficial public GraphQL endpoint that may change. It does not fetch submitted source code. Solutions are added topic-wise only when their code has been verified.
+LeetCode does not provide a documented public API, so this tracker depends on an unofficial public GraphQL endpoint that may change. It does not fetch submitted source code. The original uploaded files stay in `LeetCode/`; verified topic copies are maintained in `Topics/`.
