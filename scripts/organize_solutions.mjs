@@ -35,7 +35,8 @@ function walk(dir) {
 let copied = 0;
 for (const source of walk(sourceRoot).filter(file => path.basename(file).toLowerCase() === "solution.py")) {
   const problemDir = path.basename(path.dirname(source));
-  const slug = problemDir.replace(/^\\d+-/, "");
+  const separator = problemDir.indexOf("-");
+  const slug = separator >= 0 ? problemDir.slice(separator + 1) : problemDir;
   const topic = topicBySlug[slug] ?? "Uncategorized";
   const destinationDir = path.join("Topics", topic);
   const destination = path.join(destinationDir, `${slug}.py`);
