@@ -9,3 +9,4 @@ Browse verified solution copies by problem-solving pattern.
 - [Binary Search](Binary-Search/README.md)
 - [Sliding Window](Sliding-Window/README.md)
 - [Hash Maps](Hash-Maps/README.md)
+- [Math](Math/README.md)
