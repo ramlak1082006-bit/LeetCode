@@ -44,8 +44,10 @@ for (const source of walk(sourceRoot).filter(file => path.basename(file).toLower
   fs.copyFileSync(source, destination);
 
   if (topic !== "Uncategorized") {
-    const oldCopy = path.join("Topics", "Uncategorized", `${slug}.py`);
-    if (fs.existsSync(oldCopy)) fs.rmSync(oldCopy);
+    for (const oldName of [`${slug}.py`, `${problemDir}.py`]) {
+      const oldCopy = path.join("Topics", "Uncategorized", oldName);
+      if (fs.existsSync(oldCopy)) fs.rmSync(oldCopy);
+    }
   }
 
   console.log(`Synced ${source} -> ${destination}`);
