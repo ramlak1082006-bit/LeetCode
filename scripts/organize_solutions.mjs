@@ -3,24 +3,25 @@ import path from "node:path";
 
 const sourceRoot = "LeetCode";
 const topicBySlug = {
-  "0001-two-sum": "Hash-Maps",
-  "0027-remove-element": "Arrays",
-  "0345-reverse-vowels-of-a-string": "Two-Pointers",
-  "0680-valid-palindrome-ii": "Two-Pointers",
-  "0905-sort-array-by-parity": "Two-Pointers",
-  "0977-squares-of-a-sorted-array": "Two-Pointers",
-  "1768-merge-strings-alternately": "Strings",
-  "0088-merge-sorted-array": "Two-Pointers",
-  "0075-sort-colors": "Sorting",
-  "0344-reverse-string": "Two-Pointers",
-  "0167-two-sum-ii-input-array-is-sorted": "Two-Pointers",
-  "0283-move-zeroes": "Two-Pointers",
-  "0026-remove-duplicates-from-sorted-array": "Two-Pointers",
-  "0925-long-pressed-name": "Two-Pointers",
-  "0011-container-with-most-water": "Two-Pointers",
-  "0392-is-subsequence": "Two-Pointers",
-  "0125-valid-palindrome": "Two-Pointers",
-  "0009-palindrome-number": "Math"
+  "two-sum": "Hash-Maps",
+  "remove-element": "Arrays",
+  "reverse-vowels-of-a-string": "Two-Pointers",
+  "valid-palindrome-ii": "Two-Pointers",
+  "sort-array-by-parity": "Two-Pointers",
+  "squares-of-a-sorted-array": "Two-Pointers",
+  "merge-strings-alternately": "Strings",
+  "merge-sorted-array": "Two-Pointers",
+  "sort-colors": "Sorting",
+  "reverse-string": "Two-Pointers",
+  "two-sum-ii-input-array-is-sorted": "Two-Pointers",
+  "move-zeroes": "Two-Pointers",
+  "remove-duplicates-from-sorted-array": "Two-Pointers",
+  "long-pressed-name": "Two-Pointers",
+  "container-with-most-water": "Two-Pointers",
+  "is-subsequence": "Two-Pointers",
+  "valid-palindrome": "Two-Pointers",
+  "palindrome-number": "Math",
+  "backspace-string-compare": "Two-Pointers"
 };
 
 function walk(dir) {
@@ -34,13 +35,19 @@ function walk(dir) {
 let copied = 0;
 for (const source of walk(sourceRoot).filter(file => path.basename(file).toLowerCase() === "solution.py")) {
   const problemDir = path.basename(path.dirname(source));
-  const topic = topicBySlug[problemDir] ?? "Uncategorized";
-  const slug = problemDir.replace(/^\d+-/, "");
+  const slug = problemDir.replace(/^\\d+-/, "");
+  const topic = topicBySlug[slug] ?? "Uncategorized";
   const destinationDir = path.join("Topics", topic);
   const destination = path.join(destinationDir, `${slug}.py`);
 
   fs.mkdirSync(destinationDir, { recursive: true });
   fs.copyFileSync(source, destination);
+
+  if (topic !== "Uncategorized") {
+    const oldCopy = path.join("Topics", "Uncategorized", `${slug}.py`);
+    if (fs.existsSync(oldCopy)) fs.rmSync(oldCopy);
+  }
+
   console.log(`Synced ${source} -> ${destination}`);
   copied++;
 }
