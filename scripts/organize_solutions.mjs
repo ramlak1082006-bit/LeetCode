@@ -36,7 +36,7 @@ for (const source of walk(sourceRoot).filter(file => path.basename(file).toLower
   const problemDir = path.basename(path.dirname(source));
   const topic = topicBySlug[problemDir] ?? "Uncategorized";
   const slug = problemDir.replace(/^\d+-/, "");
-  const destinationDir = topic;
+  const destinationDir = path.join("Topics", topic);
   const destination = path.join(destinationDir, `${slug}.py`);
 
   fs.mkdirSync(destinationDir, { recursive: true });
