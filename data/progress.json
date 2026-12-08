@@ -1,128 +1,140 @@
 {
   "username": "jS6usiDjJt",
   "profileUrl": "https://leetcode.com/u/jS6usiDjJt/",
-  "fetchedAt": "2026-12-07T05:59:40.504Z",
-  "ranking": 4896622,
+  "fetchedAt": "2026-12-08T13:32:38.194Z",
+  "ranking": 4669689,
   "solved": {
-    "all": 18,
-    "easy": 15,
+    "all": 20,
+    "easy": 17,
     "medium": 3,
     "hard": 0
   },
   "available": {
-    "all": 4137,
+    "all": 4138,
     "easy": 979,
     "medium": 2160,
-    "hard": 998
+    "hard": 999
   },
   "recentAccepted": [
+    {
+      "id": "2212183626",
+      "title": "Maximum Average Subarray I",
+      "titleSlug": "maximum-average-subarray-i",
+      "acceptedAt": "2026-12-08T08:57:23.000Z"
+    },
+    {
+      "id": "2211498371",
+      "title": "Backspace String Compare",
+      "titleSlug": "backspace-string-compare",
+      "acceptedAt": "2026-12-07T12:41:48.000Z"
+    },
+    {
+      "id": "2211265434",
+      "title": "Palindrome Number",
+      "titleSlug": "palindrome-number",
+      "acceptedAt": "2026-12-07T06:40:21.000Z"
+    },
+    {
+      "id": "2211265254",
+      "title": "Valid Palindrome",
+      "titleSlug": "valid-palindrome",
+      "acceptedAt": "2026-12-07T06:40:06.000Z"
+    },
+    {
+      "id": "2211265093",
+      "title": "Is Subsequence",
+      "titleSlug": "is-subsequence",
+      "acceptedAt": "2026-12-07T06:39:55.000Z"
+    },
+    {
+      "id": "2211264885",
+      "title": "Container With Most Water",
+      "titleSlug": "container-with-most-water",
+      "acceptedAt": "2026-12-07T06:39:38.000Z"
+    },
+    {
+      "id": "2211264601",
+      "title": "Long Pressed Name",
+      "titleSlug": "long-pressed-name",
+      "acceptedAt": "2026-12-07T06:39:18.000Z"
+    },
+    {
+      "id": "2211264417",
+      "title": "Remove Duplicates from Sorted Array",
+      "titleSlug": "remove-duplicates-from-sorted-array",
+      "acceptedAt": "2026-12-07T06:39:03.000Z"
+    },
+    {
+      "id": "2211264285",
+      "title": "Move Zeroes",
+      "titleSlug": "move-zeroes",
+      "acceptedAt": "2026-12-07T06:38:52.000Z"
+    },
+    {
+      "id": "2211264178",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "titleSlug": "two-sum-ii-input-array-is-sorted",
+      "acceptedAt": "2026-12-07T06:38:42.000Z"
+    },
+    {
+      "id": "2211263919",
+      "title": "Reverse String",
+      "titleSlug": "reverse-string",
+      "acceptedAt": "2026-12-07T06:38:23.000Z"
+    },
+    {
+      "id": "2211263705",
+      "title": "Sort Colors",
+      "titleSlug": "sort-colors",
+      "acceptedAt": "2026-12-07T06:38:07.000Z"
+    },
+    {
+      "id": "2211263438",
+      "title": "Merge Sorted Array",
+      "titleSlug": "merge-sorted-array",
+      "acceptedAt": "2026-12-07T06:37:45.000Z"
+    },
+    {
+      "id": "2211263163",
+      "title": "Merge Strings Alternately",
+      "titleSlug": "merge-strings-alternately",
+      "acceptedAt": "2026-12-07T06:37:22.000Z"
+    },
+    {
+      "id": "2211262907",
+      "title": "Squares of a Sorted Array",
+      "titleSlug": "squares-of-a-sorted-array",
+      "acceptedAt": "2026-12-07T06:37:01.000Z"
+    },
+    {
+      "id": "2211262529",
+      "title": "Sort Array By Parity",
+      "titleSlug": "sort-array-by-parity",
+      "acceptedAt": "2026-12-07T06:36:32.000Z"
+    },
+    {
+      "id": "2211259963",
+      "title": "Reverse Vowels of a String",
+      "titleSlug": "reverse-vowels-of-a-string",
+      "acceptedAt": "2026-12-07T06:33:07.000Z"
+    },
+    {
+      "id": "2211259742",
+      "title": "Remove Element",
+      "titleSlug": "remove-element",
+      "acceptedAt": "2026-12-07T06:32:51.000Z"
+    },
+    {
+      "id": "2211251154",
+      "title": "Two Sum",
+      "titleSlug": "two-sum",
+      "acceptedAt": "2026-12-07T06:21:42.000Z"
+    },
     {
       "id": "2209606346",
       "title": "Remove Element",
       "titleSlug": "remove-element",
       "acceptedAt": "2026-12-04T20:59:57.000Z"
-    },
-    {
-      "id": "2209601517",
-      "title": "Reverse Vowels of a String",
-      "titleSlug": "reverse-vowels-of-a-string",
-      "acceptedAt": "2026-12-04T20:40:39.000Z"
-    },
-    {
-      "id": "2209598540",
-      "title": "Valid Palindrome II",
-      "titleSlug": "valid-palindrome-ii",
-      "acceptedAt": "2026-12-04T20:29:57.000Z"
-    },
-    {
-      "id": "2209589090",
-      "title": "Sort Array By Parity",
-      "titleSlug": "sort-array-by-parity",
-      "acceptedAt": "2026-12-04T19:59:00.000Z"
-    },
-    {
-      "id": "2209580352",
-      "title": "Squares of a Sorted Array",
-      "titleSlug": "squares-of-a-sorted-array",
-      "acceptedAt": "2026-12-04T19:34:30.000Z"
-    },
-    {
-      "id": "2209566768",
-      "title": "Merge Strings Alternately",
-      "titleSlug": "merge-strings-alternately",
-      "acceptedAt": "2026-12-04T19:00:50.000Z"
-    },
-    {
-      "id": "2209161623",
-      "title": "Merge Sorted Array",
-      "titleSlug": "merge-sorted-array",
-      "acceptedAt": "2026-12-04T07:18:59.000Z"
-    },
-    {
-      "id": "2208903532",
-      "title": "Sort Colors",
-      "titleSlug": "sort-colors",
-      "acceptedAt": "2026-12-03T20:08:23.000Z"
-    },
-    {
-      "id": "2208889096",
-      "title": "Reverse String",
-      "titleSlug": "reverse-string",
-      "acceptedAt": "2026-12-03T19:30:27.000Z"
-    },
-    {
-      "id": "2208886514",
-      "title": "Two Sum II - Input Array Is Sorted",
-      "titleSlug": "two-sum-ii-input-array-is-sorted",
-      "acceptedAt": "2026-12-03T19:24:15.000Z"
-    },
-    {
-      "id": "2208882924",
-      "title": "Move Zeroes",
-      "titleSlug": "move-zeroes",
-      "acceptedAt": "2026-12-03T19:15:50.000Z"
-    },
-    {
-      "id": "2208878139",
-      "title": "Remove Duplicates from Sorted Array",
-      "titleSlug": "remove-duplicates-from-sorted-array",
-      "acceptedAt": "2026-12-03T19:04:44.000Z"
-    },
-    {
-      "id": "2208467911",
-      "title": "Long Pressed Name",
-      "titleSlug": "long-pressed-name",
-      "acceptedAt": "2026-12-03T07:40:33.000Z"
-    },
-    {
-      "id": "2208420402",
-      "title": "Container With Most Water",
-      "titleSlug": "container-with-most-water",
-      "acceptedAt": "2026-12-03T06:27:01.000Z"
-    },
-    {
-      "id": "2207924209",
-      "title": "Is Subsequence",
-      "titleSlug": "is-subsequence",
-      "acceptedAt": "2026-12-02T13:22:01.000Z"
-    },
-    {
-      "id": "2207902353",
-      "title": "Valid Palindrome",
-      "titleSlug": "valid-palindrome",
-      "acceptedAt": "2026-12-02T12:45:51.000Z"
-    },
-    {
-      "id": "2183957919",
-      "title": "Palindrome Number",
-      "titleSlug": "palindrome-number",
-      "acceptedAt": "2026-10-28T14:01:33.000Z"
-    },
-    {
-      "id": "1879924748",
-      "title": "Two Sum",
-      "titleSlug": "two-sum",
-      "acceptedAt": "2026-01-09T16:11:52.000Z"
     }
   ]
 }
