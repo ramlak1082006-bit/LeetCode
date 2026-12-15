@@ -86,5 +86,16 @@
       "hard": 0
     },
     "ranking": 4682920
+  },
+  {
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T21:57:53.999Z",
+    "solved": {
+      "all": 20,
+      "easy": 17,
+      "medium": 3,
+      "hard": 0
+    },
+    "ranking": 4685278
   }
 ]
